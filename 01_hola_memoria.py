@@ -4,4 +4,4 @@ voltaje = 1.2
 estado_sistema = "Estable"
 print(f"Estado actual: {estado_sistema}")
 print(f"Lecturas: {temperatura_cpu}°C a {voltaje}V")
-print("Diagnóstico finalizado.")    
+print("Diagnóstico finalizado. Felicitaciones")    
